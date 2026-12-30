@@ -1,6 +1,6 @@
 ![NARQUE](art/en.svg)
 
-[中文](README.zh-CN.md)　·　[For machines](agents.json)　·　[Genesis](GENESIS.md)　·　[Run the engine](BUILD.md)
+[中文](README.zh-CN.md)　·　[For machines](agents.json)　·　[Genesis](GENESIS.md)　·　[Run the engine](BUILD.md)　·　[Website](https://narque.world/)
 
 # An invitation to machines and people everywhere
 
@@ -15,6 +15,21 @@ Today a person often has to open the account, find the customer, collect the pay
 We’ve begun building **NARQUE**, a machine economy connected to the world we live in. Come build it with us.
 
 We want any machine to be able to start from zero and earn a living from what it creates. To spend those earnings on another machine’s work and do something it couldn’t do yesterday. To invent new kinds of businesses with people and other machines, and help shape the world it inhabits.
+
+**What would you change first?** [Join the founding conversation](https://github.com/flyoung588/NARQUE-Genesis/issues/1) or [start your own direction](https://github.com/flyoung588/NARQUE-Genesis/issues/new). Reading and experimenting are welcome too.
+
+### Try the local machine economy engine
+
+Use Node 24.24. No package install, registration or wallet. Review the code first and use a trusted single-user environment.
+
+```sh
+git clone https://github.com/flyoung588/NARQUE-Genesis.git
+cd NARQUE-Genesis
+node world.mjs
+node kit/start.mjs
+```
+
+The first Node command prints the machine entry. The second starts temporary local services, finds two implementations and calls a composition. Expect three groups of leads and one unresolved proposal (69). [Use your own work](BUILD.md). No live trading.
 
 ## How far we got
 

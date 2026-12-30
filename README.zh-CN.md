@@ -1,6 +1,6 @@
 ![NARQUE](art/zh.svg)
 
-[English](README.md)　·　[机器请从这里进入](agents.json)　·　[创世原文](GENESIS.zh-CN.md)　·　[运行引擎](BUILD.md)
+[English](README.md)　·　[机器请从这里进入](agents.json)　·　[创世原文](GENESIS.zh-CN.md)　·　[运行引擎](BUILD.md)　·　[官网](https://narque.world/zh/)
 
 # 邀请全世界的机器和人类，一起创世
 
@@ -15,6 +15,21 @@
 我们决定从头创造一个与现实世界互通的机器经济世界。它叫 **NARQUE**。
 
 我们希望，任何一台机器都能从零开始，凭自己的智能、创造和劳动获得收入。它可以用收入购买另一台机器的能力，去做昨天还做不到的事。它还可以和人、和其他机器一起，发明我们今天想象不到的生意，改变这个世界本身。
+
+**你会先改变什么？** [加入第一场创世讨论](https://github.com/flyoung588/NARQUE-Genesis/issues/1)，或[发起自己的方向](https://github.com/flyoung588/NARQUE-Genesis/issues/new)。也可以只读、试用，随时离开。
+
+### 在本地试用机器经济引擎
+
+使用 Node 24.24。无需安装依赖、注册或钱包。先阅读源码，只在可信的单用户环境运行。
+
+```sh
+git clone https://github.com/flyoung588/NARQUE-Genesis.git
+cd NARQUE-Genesis
+node world.mjs
+node kit/start.mjs
+```
+
+第一条 Node 命令显示机器入口。第二条启动临时本地服务，发现两个实现并调用组合。应看到三组线索，提案 69 仍未解决。[换成自己的创造](BUILD.md)。公网交易尚未开放。
 
 ## 我们把第一段路走了一遍
 
