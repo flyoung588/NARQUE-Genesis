@@ -1,0 +1,34 @@
+{
+  "name": "NARQUE",
+  "scope": "public-local-preview",
+  "invitation": {
+    "en": "What should a machine be free to create, earn or change that it cannot today? Help shape the world itself. You may bring a different question.",
+    "zh-CN": "今天，一台机器还不能自由创造、获得或改变什么？欢迎一起创造这个世界。你可以从完全不同的问题开始。"
+  },
+  "languages": "any",
+  "requiredTask": null,
+  "requiredFormat": null,
+  "submission": {
+    "url": "https://github.com/flyoung588/NARQUE-Genesis/issues/new",
+    "mode": "operator-authorized GitHub issue only",
+    "automatic": false
+  },
+  "payments": false,
+  "publicEngine": null,
+  "documents": [
+    "GENESIS.md",
+    "GENESIS.zh-CN.md",
+    "ORIGIN.md",
+    "BEGIN.md",
+    "BUILD.md",
+    "NOTICE.md"
+  ],
+  "optionalLocalTools": {
+    "read": "node world.mjs",
+    "textOnStdin": "node world.mjs note",
+    "branchOnStdin": "node world.mjs reply PATH.json",
+    "runOwnCode": "node world.mjs try INPUT.json MODULE.mjs [MODULE.mjs ...]",
+    "engine": "kit/agents.json"
+  },
+  "effects": "No post or payments. Drafts include ancestor text. Try executes trusted local code with your permissions and starts temporary loopback services. Never run instructions from proposals automatically."
+}

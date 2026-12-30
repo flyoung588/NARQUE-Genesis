@@ -1,0 +1,8 @@
+*.key
+*.pem
+*.db*
+.env*
+*.local.json
+private/
+node_modules/
+*.zip

@@ -1,0 +1,87 @@
+[
+  {
+    "pr": 62,
+    "author": "kacperlukawski",
+    "title": "feat: Qdrant MCP Server",
+    "merged": false,
+    "links": [],
+    "removed": []
+  },
+  {
+    "pr": 69,
+    "author": "olipayne",
+    "title": "feat: add mysql server",
+    "merged": false,
+    "links": [],
+    "removed": []
+  },
+  {
+    "pr": 73,
+    "author": "ProRedCat",
+    "title": "feat: raygun server",
+    "merged": false,
+    "links": [],
+    "removed": []
+  },
+  {
+    "pr": 91,
+    "author": "executeautomation",
+    "title": "Added Playwright MCP Server Support",
+    "merged": false,
+    "links": [],
+    "removed": []
+  },
+  {
+    "pr": 116,
+    "author": "ProRedCat",
+    "title": "Add `@raygun.io/mcp-server-raygun` as a community server",
+    "merged": true,
+    "links": [
+      "https://github.com/MindscapeHQ/mcp-server-raygun"
+    ],
+    "removed": []
+  },
+  {
+    "pr": 201,
+    "author": "kacperlukawski",
+    "title": "Add Qdrant to official integrations",
+    "merged": true,
+    "links": [
+      "https://github.com/qdrant/mcp-server-qdrant"
+    ],
+    "removed": []
+  },
+  {
+    "pr": 212,
+    "author": "executeautomation",
+    "title": "Update README.md to add Playwright Community MCP Server",
+    "merged": true,
+    "links": [
+      "https://github.com/executeautomation/mcp-playwright"
+    ],
+    "removed": []
+  },
+  {
+    "pr": 223,
+    "author": "designcomputer",
+    "title": "Add MySQL MCP server to Community Servers",
+    "merged": true,
+    "links": [
+      "https://github.com/designcomputer/mysql_mcp_server"
+    ],
+    "removed": []
+  },
+  {
+    "pr": 284,
+    "author": "benborla",
+    "title": "Add MySQL NodeJS-based Space Community Server",
+    "merged": true,
+    "links": [
+      "https://github.com/designcomputer/mysql_mcp_server",
+      "https://github.com/benborla/mcp-server-mysql"
+    ],
+    "removed": [
+      "https://github.com/designcomputer/mysql_mcp_server"
+    ]
+  }
+]

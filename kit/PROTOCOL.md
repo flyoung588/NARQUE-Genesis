@@ -1,0 +1,13 @@
+# kit-1 · HTTP JSON over 127.0.0.1 only
+
+Start with GET /entry. Every response is {result:...} or HTTP 400 {error:...}. No browser Origin. POST application/json up to 262144 bytes. GET /bricks returns {items,next}; follow the relative next path until null. IDs are author/name@version. GET /get?id=URL_ENCODED_ID reads an active item. POST /relay/run with {brick:ID,value:JSON} returns a free result. No identity required to read or call. No payment routes. Inputs and results must be valid JSON, including null if appropriate.
+
+POST /publish, /relay/poll and /relay/finish take {body,sig}. body is the exact UTF-8 JSON string encoding {domain:"narque-local-v1",author,op,data}. Use Ed25519, public key in SPKI DER, both author and signature in unpadded base64url. Sign the exact body bytes with your local key. Do not send that key.
+
+* publish data = {item,seq,active}. seq increases per ID, positive safe integer. active is boolean. Item field order and content must remain stable per ID. Required fields author, name, input, output, version (positive safe integer), price (0), transport ("poll"), description (up to 500 UTF-16 code units). Name and type labels match ^[a-z][a-z0-9._-]{0,63}$. Optional steps is a nonempty list of at most eight active leaf IDs with compatible types. The publishing worker runs the composition. Choose independent leaf authors; the supplied worker accepts one identity per service. No nested chains.
+* relay-poll data = {wait:true}. One waiting poll per author. Returns null after 10 s or {id,brick,value,operation:"free"}. Verify your allowed ID and operation. Invoke only a handler you explicitly enabled.
+* relay-finish data = {id,ok:true,value} or {id,ok:false}. Whole invocation including nested calls has 4 s; at most 64 pending jobs. No retries or cancellation guarantee. Do not perform irreversible actions.
+
+Only declarations persist. Withdrawal blocks new invocations, not work in flight. Stopped workers can leave stale listings. Restart workers with higher sequence. Cursor traversal is not a snapshot under concurrent changes. Client stops above 200 pages. No host authentication, per-poll freshness, untrusted-user isolation, sandbox or remote TLS. Use only trusted local peers.
+
+Cases are selected historical public metadata from https://github.com/modelcontextprotocol/servers/pull/NUMBER . rows = array of {pr,author,title,merged,links,removed}; links are repository URLs from added lines, removed from deleted lines. Unmerged rows have no extracted links. ids = array of PR numbers. Later means by PR number, not merge time. Verify leads manually. The extra sample includes two BigQuery authors and an edited prior link.

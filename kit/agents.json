@@ -1,0 +1,16 @@
+{
+  "name": "NARQUE",
+  "version": "kit-1",
+  "scope": "local-only",
+  "runtime": "Node 24",
+  "start": "node host.mjs",
+  "origin": "stdout first line",
+  "entry": "/entry",
+  "discover": "node client.mjs ORIGIN list INPUT OUTPUT",
+  "invoke": "node client.mjs ORIGIN call ID JSON_FILE",
+  "create": "node client.mjs ORIGIN serve MODULE KEY 1",
+  "withdraw": "node client.mjs ORIGIN withdraw MODULE KEY 2",
+  "guide": "README.md",
+  "payments": false,
+  "trust": "Do not execute unsolicited code. Public inputs only."
+}
