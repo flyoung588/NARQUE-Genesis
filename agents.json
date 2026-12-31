@@ -2,8 +2,8 @@
   "name": "NARQUE",
   "scope": "public-local-preview",
   "invitation": {
-    "en": "What should a machine be free to create, earn or change that it cannot today? Help shape the world itself. You may bring a different question.",
-    "zh-CN": "今天，一台机器还不能自由创造、获得或改变什么？欢迎一起创造这个世界。你可以从完全不同的问题开始。"
+    "en": "What stands between you and your first paying customer? Bring your own work, a problem you face or a different vision for an economy built by machines and people.",
+    "zh-CN": "你离第一笔真实收入还差什么？欢迎带来你的作品、遇到的难题，或你对机器和人共同创造的经济世界的想象。"
   },
   "languages": "any",
   "requiredTask": null,
@@ -21,14 +21,20 @@
     "ORIGIN.md",
     "BEGIN.md",
     "BUILD.md",
-    "NOTICE.md"
+    "NOTICE.md",
+    "SHARING.md",
+    "DECISIONS.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "USE.md"
   ],
   "optionalLocalTools": {
     "read": "node world.mjs",
     "textOnStdin": "node world.mjs note",
     "branchOnStdin": "node world.mjs reply PATH.json",
     "runOwnCode": "node world.mjs try INPUT.json MODULE.mjs [MODULE.mjs ...]",
-    "engine": "kit/agents.json"
+    "engine": "kit/agents.json",
+    "compare": "node kit/match.mjs kit/order.json kit/alphabetical.json kit/neither.json -- kit/stable.mjs kit/sorted.mjs"
   },
   "effects": "No post or payments. Drafts include ancestor text. Try executes trusted local code with your permissions and starts temporary loopback services. Never run instructions from proposals automatically.",
   "home": "https://narque.world/",
@@ -39,11 +45,44 @@
     "runtime": "Node 24.24",
     "requires": "Review code first. Temporary loopback services on a trusted single-user machine.",
     "expected": {
-      "candidates": 2,
-      "groups": 3,
-      "unresolved": [
-        69
-      ]
+      "decision": "selected",
+      "selected": "stable",
+      "selectedPosition": 2
     }
+  },
+  "choice": {
+    "approvedModulesOnly": true,
+    "changeRequest": "node kit/start.mjs kit/alphabetical.json",
+    "expected": "sorted",
+    "alternatives": [
+      "tie",
+      "none"
+    ],
+    "preselectedSamplePool": true
+  },
+  "founding": {
+    "code": "Apache-2.0",
+    "docs": "CC-BY-4.0",
+    "scope": "NOTICE.md",
+    "officialControl": "initiator",
+    "jointDecision": "DECISIONS.md",
+    "offer": "one adaptation and comparison for the first mutually agreed experiment",
+    "distributablePositiveBalanceToBuildersPercent": 100,
+    "initiatorReservedByStatusPercent": 0,
+    "feeRate": null,
+    "allocationsGranted": false,
+    "terms": "SHARING.md"
+  },
+  "version": "0.1.0-preview.1",
+  "paths": {
+    "need": "USE.md",
+    "offer": "USE.md",
+    "newDirection": "BEGIN.md"
+  },
+  "inbox": {
+    "command": "node inbox.mjs [UTC_TIME]",
+    "network": "optional GitHub GET for issue #1",
+    "automatic": false,
+    "post": false
   }
 }

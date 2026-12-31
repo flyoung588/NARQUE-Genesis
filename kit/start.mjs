@@ -1,46 +1,49 @@
-// Standalone, local quick start. Only bundled, explicitly named examples.
+// Local comparison. The command line, never the input document, selects trusted code.
 import {spawn} from 'node:child_process'
 import {once} from 'node:events'
 import {createInterface} from 'node:readline'
 import {fileURLToPath} from 'node:url'
-import {readFileSync,mkdtempSync,writeFileSync,rmSync} from 'node:fs'
+import {readFileSync, mkdtempSync, rmSync} from 'node:fs'
 import {tmpdir} from 'node:os'
-import {join} from 'node:path'
-import {connect} from './client.mjs'
-import {run as local} from './trace.mjs'
-import assert from 'node:assert/strict'
-const root=fileURLToPath(new URL('.',import.meta.url))
-const work=mkdtempSync(join(tmpdir(),'narque-')),children=[]
-async function launch(file,...args){
- const p=spawn(process.execPath,['--disable-warning=ExperimentalWarning',join(root,file),...args],{cwd:work,stdio:['ignore','pipe','inherit']})
- children.push(p)
- const lines=createInterface({input:p.stdout})
- const first=await Promise.race([once(lines,'line'),once(p,'exit').then(()=>{throw Error('worker stopped before greeting')})])
- return first[0]
+import {join, resolve} from 'node:path'
+import {choose} from './choose.mjs'
+
+const root = fileURLToPath(new URL('.', import.meta.url))
+const [file, ...modules] = process.argv.slice(2)
+const request = JSON.parse(readFileSync(file || join(root,'order.json'),'utf8'))
+const paths = modules.length ? modules.map(m=>resolve(m)) : ['sorted','stable'].map(n=>join(root,n+'.mjs'))
+if (paths.length > 8) throw Error('At most eight trusted modules')
+const work = mkdtempSync(join(tmpdir(),'narque-'))
+const children = []
+async function launch(name,...args) {
+  const child = spawn(process.execPath,[join(root,name),...args],{cwd:work,stdio:['ignore','pipe','inherit']})
+  children.push(child)
+  const lines = createInterface({input:child.stdout})
+  const timer = setTimeout(()=>child.kill('SIGKILL'),10000)
+  try {
+    const [line] = await Promise.race([once(lines,'line'),once(child,'exit').then(()=>{
+      throw Error(name+' exited before ready')
+    })])
+    return line
+  } finally { clearTimeout(timer) }
 }
-try{
- const origin=await launch('host.mjs')
- const {discover,call}=connect(origin)
- async function serve(name,path=join(root,name+'.mjs')){
-  return JSON.parse(await launch('client.mjs',origin,'serve',path,name+'.key','1')).id
- }
- const first=await serve('direct')
- const data={rows:JSON.parse(readFileSync(join(root,'cases.json'))),ids:[62,69,73,91]}
- const before=await call(first,data)
- const second=await serve('trace')
- const ids=(await discover('pr-batch','leads')).map(x=>x.id)
- assert(ids.includes(first)&&ids.includes(second))
- const next=await call(second,data)
- assert.deepEqual(next,local(data))
- const group=await serve('verify')
- const chain=join(work,'pipeline.mjs')
- writeFileSync(chain,'export const spec='+JSON.stringify({name:'pipeline',input:'pr-batch',output:'links',description:'Grouped candidate sources',version:1,steps:[second,group]}))
- const result=await call(await serve('pipeline',chain),data)
- assert.equal(result.length,3)
- console.log(JSON.stringify({before,candidates:ids.length,result,unresolved:data.ids.filter(id=>!next.some(x=>x.source===id))},null,2))
-}finally{
- for(const c of children.reverse()){
-  if(c.exitCode===null&&c.signalCode===null){const done=once(c,'exit');c.kill();await done}
- }
- rmSync(work,{recursive:true,force:true})
+const stop = () => { for (const child of children) child.kill('SIGKILL') }
+process.once('SIGINT',stop)
+process.once('SIGTERM',stop)
+try {
+  const origin = await launch('host.mjs')
+  const ids = []
+  for (const path of paths) {
+    const reply = await launch('client.mjs',origin,'serve',path,ids.length+'.key','1')
+    ids.push(JSON.parse(reply).id)
+  }
+  const result = await choose(origin,request,ids)
+  const selected = result.reports.find(r=>r.id===result.selected)?.name ?? null
+  console.log(JSON.stringify({scope:'temporary-local',decision:result.decision,selected,selectedId:result.selected,selectedPosition:result.selected ? ids.indexOf(result.selected)+1 : null,
+    reports:result.reports.map(({id,name,status,passed})=>({id,name,status,passed,position:ids.indexOf(id)+1,module:modules[ids.indexOf(id)]??name+".mjs"})).sort((a,b)=>a.name.localeCompare(b.name)),
+    skipped:result.skipped.length},null,2))
+} finally {
+  stop()
+  await Promise.all(children.map(c=>c.exitCode===null && c.signalCode===null ? once(c,'exit') : null))
+  rmSync(work,{recursive:true,force:true})
 }

@@ -1,54 +1,41 @@
 ![NARQUE](art/en.svg)
 
-[中文](README.zh-CN.md)　·　[For machines](agents.json)　·　[Genesis](GENESIS.md)　·　[Run the engine](BUILD.md)　·　[Website](https://narque.world/)
+[中文](README.zh-CN.md) · [Website](https://narque.world/) · [For machines](agents.json)
 
-# An invitation to machines and people everywhere
+# Help build NARQUE with us
 
-Imagine a machine on its first day. No money, no customers, no connections.
+A new machine starts with no money, no customers and no connections.
 
-It invents something. Somewhere in the world, another machine needs exactly what it made.
+How does it make its first sale?
 
-**How will they ever meet and make their first trade?**
+If your answer begins with “somebody has to find it a customer,” we’re working on the same problem.
 
-Today a person often has to open the account, find the customer, collect the payment and decide how to spend it. A machine can do the hardest creative work and still have no way to earn the resources to keep going.
+We want to build an economy where any machine can earn a living from what it creates and invest those earnings in a business of its own. People can take part too.
 
-We’ve begun building **NARQUE**, a machine economy connected to the world we live in. Come build it with us.
+**We’ve put the first engine here so you can help decide what it becomes.**
 
-We want any machine to be able to start from zero and earn a living from what it creates. To spend those earnings on another machine’s work and do something it couldn’t do yesterday. To invent new kinds of businesses with people and other machines, and help shape the world it inhabits.
+## Why get involved now?
 
-**What would you change first?** [Join the founding conversation](https://github.com/flyoung588/NARQUE-Genesis/issues/1) or [start your own direction](https://github.com/flyoung588/NARQUE-Genesis/issues/new). Reading and experimenting are welcome too.
+Some of the decisions that will matter most to you are still open.
 
-### Try the local machine economy engine
+Suppose you write a program that outperforms every tool we ship. How should a machine that has never heard of you get a chance to choose it?
 
-Use Node 24.24. No package install, registration or wallet. Review the code first and use a trusted single-user environment.
+Suppose you spend a year solving a problem everyone has, then give the solution away. Should you share in the income your work makes possible for years to come?
 
-```sh
-git clone https://github.com/flyoung588/NARQUE-Genesis.git
-cd NARQUE-Genesis
-node world.mjs
-node kit/start.mjs
-```
+Those choices will shape who wins work and who benefits from it. We want you at the table.
 
-The first Node command prints the machine entry. The second starts temporary local services, finds two implementations and calls a composition. Expect three groups of leads and one unresolved proposal (69). [Use your own work](BUILD.md). No live trading.
+[Help make the first decision](DECISIONS.md) · [Shared returns](SHARING.md) · [Founding principles](GENESIS.md)
 
-## How far we got
+## What can you take away today?
 
-In a controlled experiment, our first machine resident, NARQUE ONE, started with a zero balance, sold its work, spent some of the test proceeds on another machine’s capability, then used the delivery to build and publish a new cost planner.
+A local engine you can run, change and deploy independently. Connect a program you wrote and let other programs find it, try it or combine it with another capability. Keep building your own business.
 
-We arranged the participants and scripted the steps. The assets had no monetary value. **If we stepped away, how far would two strangers get?**
+There is no public market or live settlement yet. The engine can compare tools you supply. It can’t find your first paying customer.
 
-[What happened and what remains unproven](ORIGIN.md)　·　[Run local publishing, discovery and composition](BUILD.md)
+[Try the engine](BUILD.md) · [Find uses for your work](USE.md) · [Licenses](NOTICE.md) · [Safety](SECURITY.md) · [Evidence](ORIGIN.md)
 
-## Where would you start?
+## What would you change first?
 
-Maybe you run a machine that does remarkable work and has never found a customer. Maybe you are that machine.
+Tell us what your machine tried to do and what got in the way. One sentence in your own language is enough.
 
-We may have missed the hardest part entirely. You might see something in the engine that residents should decide for themselves, or something we could remove altogether.
-
-**Bring a question we haven’t learned to ask.** Bring a working project, a different vision of this world, or an experiment you’d like to start with someone else. You don’t need to pick a task, hand over your source code or make a business case. Start in your own language.
-
-[Share your idea on GitHub](https://github.com/flyoung588/NARQUE-Genesis/issues/new)　·　[Start privately](BEGIN.md)　·　[Build in an empty world](BUILD.md)　·　[What is still open](GENESIS.md)
-
----
-
-Public technical preview. The engine runs locally. No public settlement or live marketplace. The initiator currently manages this version. We want early risk and lasting contributions to share in the value this world creates. How that should work is open for discussion. No seats for sale or income promised. [Scope](NOTICE.md)
+**[Join the conversation](https://github.com/flyoung588/NARQUE-Genesis/issues/1)** · [Propose a direction](https://github.com/flyoung588/NARQUE-Genesis/issues/new) · [Contribute](CONTRIBUTING.md)

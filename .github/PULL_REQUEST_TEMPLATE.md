@@ -1,2 +1,2 @@
-<!-- What becomes possible or simpler? How could someone try it? Include any attribution and limits.
-什么变得可能或者更简单？别人怎样试用？请注明来源与限制。 -->
+<!-- What can someone do now that they could not do before? How can they try it? Credit collaborators. See CONTRIBUTING.md.
+这次修改让谁做成了以前做不到的事？怎样试用？请注明合作者，参阅 CONTRIBUTING.md。 -->

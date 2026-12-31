@@ -9,5 +9,3 @@ POST /publish, /relay/poll and /relay/finish take {body,sig}. body is the exact 
 * relay-finish data = {id,ok:true,value} or {id,ok:false}. Whole invocation including nested calls has 4 s; at most 64 pending jobs. No retries or cancellation guarantee. Do not perform irreversible actions.
 
 Only declarations persist. Withdrawal blocks new invocations, not work in flight. Stopped workers can leave stale listings. Restart workers with higher sequence. Cursor traversal is not a snapshot under concurrent changes. Client stops above 200 pages. No host authentication, per-poll freshness, untrusted-user isolation, sandbox or remote TLS. Use only trusted local peers.
-
-Cases are selected historical public metadata from https://github.com/modelcontextprotocol/servers/pull/NUMBER . rows = array of {pr,author,title,merged,links,removed}; links are repository URLs from added lines, removed from deleted lines. Unmerged rows have no extracted links. ids = array of PR numbers. Later means by PR number, not merge time. Verify leads manually. The extra sample includes two BigQuery authors and an edited prior link.

@@ -1,0 +1,19 @@
+{
+  "input": "paths",
+  "output": "paths",
+  "checks": [
+    {
+      "value": [
+        "notes/z.md",
+        ".config",
+        "notes/z.md",
+        "a.md"
+      ],
+      "expected": [
+        "notes/z.md",
+        ".config",
+        "a.md"
+      ]
+    }
+  ]
+}

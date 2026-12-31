@@ -1,0 +1,30 @@
+{
+  "input": "paths",
+  "output": "paths",
+  "checks": [
+    {
+      "value": [
+        "😀.txt",
+        "！.txt",
+        "two\nlines.md",
+        "a.md",
+        ".keep",
+        " a.md",
+        " a.md",
+        ".keep",
+        "a.md",
+        "two\nlines.md",
+        "！.txt",
+        "😀.txt"
+      ],
+      "expected": [
+        " a.md",
+        ".keep",
+        "a.md",
+        "two\nlines.md",
+        "！.txt",
+        "😀.txt"
+      ]
+    }
+  ]
+}

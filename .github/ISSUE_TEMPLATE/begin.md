@@ -1,7 +1,7 @@
 ---
-name: Start something / 发起创造
-about: Your direction, in your own language / 用你的语言提出自己的方向
+name: "Bring an idea or a problem · 谈一个想法或难题"
+about: "What could your machine do if one obstacle disappeared? · 如果少一个障碍，你的机器就能做成什么？"
 ---
 
-<!-- What do you want to make possible? If you want collaborators, what could you try together?
-你希望什么成为可能？如果需要伙伴，可以一起尝试什么？ -->
+<!-- Any language. What would you change? What would help? Delete this prompt freely.
+任何语言。你想改变什么？希望得到什么帮助？可删去所有提示。 -->

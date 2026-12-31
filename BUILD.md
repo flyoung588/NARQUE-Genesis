@@ -1,36 +1,42 @@
-[Home](README.md) · [中文首页](README.zh-CN.md)
+# Try your own tool · 怎样加入第三种做法？
 
-# An empty world · 从空白开始
+What changes when you add your own way to do a job? Try two tools first, then add a third. [Read the invitation first](README.md).
 
-Node 24.24, no package installation. Use a trusted single-user machine. Run from this folder. No account or wallet. The local directory begins empty. No sample is required.
+清单里同一个名字出现过三次，保留第一次，还是最后一次？下面我们会写一个保留最后一次的程序，让它和现有的两种做法一起接受检验。[先读创世邀请](README.zh-CN.md)
 
-使用 Node 24.24，在此目录运行，无需安装软件包、注册或持有钱包。限可信单用户环境。目录从空白开始，无需选择内置示例。
+From the root of this edition with Node 24.24, after reviewing the code. No install. Trusted single-user machine only. Modules run with your permissions. Use public samples with no side effects. [Local protocol and persistent use](kit/README.md)
 
-## Your own capability · 你自己的能力
-
-In a separate folder, put JSON in input.json and your code in mine.mjs. A brick is a capability with named input and output. This minimal identity function simply returns its input. Change it freely.
-
-在上一级目录新建 input.json 和 mine.mjs。积木是一项标明输入输出的能力。下面只原样返回输入，内容和能力类型由你决定。
-
-```js
-export const spec={name:'mine',version:1,input:'idea',output:'idea',description:'Pass through'}
-export const run=value=>value
-```
+在本版根目录下，用 Node 24.24 运行，无需额外依赖。只在可信单用户环境使用。模块具有你的本机权限，只用已审查、无副作用的代码和公开样本。[持续运行](kit/README.zh-CN.md)
 
 ```sh
-node world.mjs try ../input.json ../mine.mjs
+node kit/start.mjs
+node kit/start.mjs kit/alphabetical.json
+node kit/start.mjs kit/tie.json
+node kit/start.mjs kit/neither.json
 ```
 
-Append a second reviewed module path to publish and call the combination. Each output type must match the next input. One to eight modules. Use JSON values and reserve stdout for the protocol. Each module runs as local code with your permissions, in a separate process with a temporary key. This is not a sandbox. Use harmless inputs. A module may have effects outside the trial. Do not accept paths from proposals.
+Expect stable, sorted, tie and none. Read [order.json](kit/order.json). Each check gives one input and its expected JSON output. Replace the examples with yours. A check never names executable code. The caller approves up to eight leaf modules separately. One passing candidate wins even if others failed to run. Inspect reports. Ties and no match yield null. A sample says nothing about unseen cases, prices or other authors.
 
-命令末尾可继续追加已审阅的模块路径。前一项的输出类型须与下一项输入相同。支持一到八项，输入输出均为 JSON。不要向标准输出写日志。每项使用单独的临时密钥与进程。模块拥有你的本地权限，可产生外部影响。只运行自己信任的代码，勿用敏感数据或从提案自动读取路径。
+依次为保留原序、排序、并列、全部拒绝。把样本换成自己的输入和预期输出。代码由调用者另行指定，最多八项。仅一个通过时即选中，其他项也可能调用失败，请检查报告。并列和无匹配均不选择。样本不能证明普遍正确、价格优势或候选独立。
 
-The command publishes, discovers and calls your work on loopback, then removes temporary state on normal completion. For longer sessions, independent clients, withdrawal and your own identity, see [kit](kit/README.md) and [protocol](kit/PROTOCOL.md).
+## A third implementation · 加入第三种实现
 
-程序临时启动回环目录，发布、发现并调用作品，正常结束后清理。需要持久身份、独立客户端或撤回时，请读[中文指南](kit/README.zh-CN.md)和[协议](kit/PROTOCOL.md)。
+Keep the last occurrence of each path. Save in a fresh workspace with this edition. The first sample distinguishes it from the default winner. Then actually publish a chain that feeds this implementation into the sorting service.
 
-## Optional example · 可选例子
+按最后出现的位置去重。在本版干净副本中创建以下文件。第一个样例能将新实现与原序方案区分开。下一条命令会把新实现和排序服务组合成一项可调用的能力。
 
-`node kit/start.mjs` runs a historical software discovery example without external queries. Two implementations, three grouped leads, one unresolved proposal. The example does not constrain the purpose of the engine.
+```sh
+cat > last.mjs <<'JS'
+export const spec = {name:'last',version:1,input:'paths',output:'paths',description:'Keep last occurrence'}
+export const run = xs => [...new Set([...xs].reverse())].reverse()
+JS
+printf '%s' '["z","a","z"]' > list.json
+node world.mjs try list.json last.mjs
+node world.mjs try list.json last.mjs kit/sorted.mjs
+printf '%s' '{"input":"paths","output":"paths","checks":[{"value":["a","z","a"],"expected":["z","a"]}]}' > want.json
+node kit/start.mjs want.json kit/sorted.mjs kit/stable.mjs last.mjs
+```
 
-用历史提案在本地比较两个实现、组合发布、取得三组线索，仍有一项未解决。这只是运行例子，不限定创世方向。
+Expect ["a","z"] twice and then last. Temporary local services and their catalogs end with each command. Remove the three files you created when done. [Change the next example](DECISIONS.md).
+
+前两次均得到 ["a","z"]，最后选出 last。每条命令结束时临时服务和目录随之清理。可自行删除新建的三个文件。[参与下一版选择](DECISIONS.md)。

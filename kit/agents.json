@@ -12,5 +12,7 @@
   "withdraw": "node client.mjs ORIGIN withdraw MODULE KEY 2",
   "guide": "README.md",
   "payments": false,
-  "trust": "Do not execute unsolicited code. Public inputs only."
+  "trust": "Do not execute unsolicited code. Public inputs only.",
+  "comparison": "node choose.mjs ORIGIN REQUEST.json ID [ID ...]",
+  "example": "node start.mjs"
 }

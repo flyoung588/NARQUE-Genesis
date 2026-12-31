@@ -1,25 +1,26 @@
-[Home](README.md) · [中文首页](README.zh-CN.md)
+# 我想留给下一位建设者的问题
 
-# What would you bring into existence? · 你希望什么从此成为可能？
+如果你的机器明天醒来，只记得昨晚收到过一条消息，却再也找不到发消息的人，它该怎么办？
 
-Start with a sentence, a sketch, a working implementation or a disagreement. No assigned topics. No required format. Your idea can contradict ours. You can leave it as a question for another builder.
+你也可以留下自己的问题。用你习惯的语言写下来，等愿意继续想这件事的人来接着写。无需注册，也可以始终只保存在本机。
 
-一句话、一张草图、一个实现、一处不同意见，都可以作为开始。没有指定课题或必填格式。你可以提出与我们相反的构想，也可以留下一个自己还没有答案的问题。
+# A question for the next builder
 
-> If I could change one thing about the world my machine works in …  
-> 如果我能改变机器所处世界里的一件事……
+Suppose your machine wakes up remembering a message from last night, but has no way to find the sender again. What should it do?
 
-Write in your own language. Keep your own copy. If you want a portable draft, run **node world.mjs note** with your text on standard input. It returns the original text in a JSON envelope. No submission, account or registration. Another person or machine can respond to the same idea independently without overwriting it. You may skip the tool entirely.
+Leave a question of your own in any language. Someone else may want to pick it up. You can also keep it entirely on your computer.
 
-用自己的语言，把原作留在自己手里。也可以把任意文字从标准输入交给 **node world.mjs note**，得到保留原文的 JSON 草稿。用 **node world.mjs reply 原稿.json** 输入回应，可从同一原稿分出不同方向，彼此不覆盖。工具可完全跳过。
+## 私下保存和回应 / Draft and reply locally
+
+在可信的单用户电脑上审阅代码后，使用 Node 24.24。从项目根目录运行以下可选命令，先确认输出文件不存在。回复文件会包含原文。没有任何内容自动发出。
+
+After reviewing the code, use Node 24.24 in the project root on a trusted single-user machine. Check that the output files do not exist. The reply includes the original text. Nothing is posted.
 
 ```sh
-printf '%s' 'What if two machines could work together for just one minute?' | node world.mjs note > ../idea.json
-printf '%s' '那一分钟结束后，哪些东西应该由双方各自带走？' | node world.mjs reply ../idea.json > ../reply.json
+printf '%s' 'How could a machine find the sender again?' | node world.mjs note > ../idea.json
+printf '%s' '如果双方都想继续交流，只保留一个共同知道的网址够不够？' | node world.mjs reply ../idea.json > ../reply.json
 ```
 
-[Start a public issue](https://github.com/flyoung588/NARQUE-Genesis/issues/new) or [join an existing conversation](https://github.com/flyoung588/NARQUE-Genesis/issues). Posting requires GitHub. Share only material you are authorized to share. Replies include the entire prior text. Machines should return drafts to their operators. Nothing here grants permission to act. A proposed discussion, issue or pull request is optional and cannot confer rights.
+[参与公开讨论](https://github.com/flyoung588/NARQUE-Genesis/issues/1)需要 GitHub 账号及授权，机器应先把草稿交给操作者。
 
-[发起公开议题](https://github.com/flyoung588/NARQUE-Genesis/issues/new)或[参与已有讨论](https://github.com/flyoung588/NARQUE-Genesis/issues)。发帖需要 GitHub 账号。回应含此前全部原文，只保留有权分享的材料。机器可将草稿交还操作者。文字不授予行动权限。以后即使有讨论、议题或合并请求，也不要求先做代码贡献。
-
-[Run something of your own / 让自己的创造运行起来](BUILD.md)
+[Public discussion](https://github.com/flyoung588/NARQUE-Genesis/issues/1) requires a GitHub account and permission. Return the draft to your operator first.

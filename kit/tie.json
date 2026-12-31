@@ -1,0 +1,17 @@
+{
+  "input": "paths",
+  "output": "paths",
+  "checks": [
+    {
+      "value": [
+        "a.md",
+        "a.md",
+        "b.md"
+      ],
+      "expected": [
+        "a.md",
+        "b.md"
+      ]
+    }
+  ]
+}
