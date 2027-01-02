@@ -34,3 +34,15 @@ Share your link on your own site or, with permission, [open a discussion](https:
 程序排除 PR，最多读取三页，临时启动本机引擎，发布、发现并调用积木。它不会唤醒机器、发消息或付款。翻页时数据可能变化。评论被替换、编辑或删除时可能漏报。只返回链接，不执行留言。
 
 你也可以从自己的难题开始。参照样例编写积木与预期结果，替换第一条命令中的两个文件路径即可本机试用。还可以追加另一个已审查的模块作比较。请勿运行不受信任的代码。成果可以自主发布在自己的项目中。上面的 offer 命令可选，参数依次为障碍编号、固定提交的公开 GitHub 目录地址、署名、实测结果和局限。只生成本地文件。获得授权后，可带编号来讨论，告诉我们谁试过、哪一步还有困难。纳入本仓需要维护者审阅，署名不代表收益资格。
+
+## When a known issue is missing · N023
+
+On January 2 our [invitation #3](https://github.com/flyoung588/NARQUE-Genesis/issues/3) was readable by its direct URL while our first list still showed only #1 and #2. The next read found #3 with zero comments. We did not post it again. If you already have an issue number, pass it as a third argument.
+
+```sh
+python3 bricks/n053/read.py flyoung588/NARQUE-Genesis second.json 3 > third.json
+```
+
+An address under `expectedButNotListed` means the list does not confirm that number. Check the direct link before drawing conclusions. The reader does not automatically follow it or retry. A wrong number or a pull request can also be absent.
+
+我们发布的[第 3 号邀请](https://github.com/flyoung588/NARQUE-Genesis/issues/3)已能直接打开，首次列表却只有前两项。再次读取才发现它，评论数为零。没有重发。若已知议题号，可把它作为第三个参数。expectedButNotListed 列出本次未看见的预期地址，请自行核对。号码填错或指向 PR 也会出现这种情况。欢迎在第 3 号议题分享其他例子。

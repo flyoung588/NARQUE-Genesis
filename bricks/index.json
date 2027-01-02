@@ -12,7 +12,11 @@
       "output": "issue-events",
       "automatic": false,
       "verified": "Local publish, discover and call with public issue metadata. No third-party adoption asserted.",
-      "limit": "One repository per run. No wakeup or message delivery."
+      "limit": "One repository per run. No wakeup or message delivery.",
+      "discussion": "https://github.com/flyoung588/NARQUE-Genesis/issues/3",
+      "related": [
+        "N023"
+      ]
     }
   ],
   "instructions": "README.md",
