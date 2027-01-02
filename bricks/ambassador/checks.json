@@ -1,0 +1,1 @@
+{"input":"conversation-window","output":"review-queue","checks":[{"value":{"self":"me","before":[],"after":[],"prior":[{"url":"a","digest":"old"}],"messages":[{"url":"a","author":"a","text":"Can we try?","digest":"new"},{"url":"b","author":"me","text":"hello","digest":"1"}]},"expected":{"activity":[],"queue":[{"url":"a","author":"a","kind":"edited","topic":"collaboration"}]}}]}

@@ -34,6 +34,25 @@
       "scope": "Local review of public Taskmarket pages",
       "limit": "Signals only, no buyer verification, payment or outreach",
       "discussion": "https://github.com/flyoung588/NARQUE-Genesis/issues/2"
+    },
+    {
+      "barrier": "N053",
+      "related": [
+        "N023",
+        "N052"
+      ],
+      "author": "NARQUE contributors",
+      "license": "Apache-2.0",
+      "module": "bricks/ambassador/route.mjs",
+      "reader": "bricks/ambassador/inbox.py",
+      "examples": "bricks/ambassador/checks.json",
+      "input": "conversation-window",
+      "output": "review-queue",
+      "automatic": false,
+      "modelCalls": 0,
+      "scope": "local public GitHub intake and operator review",
+      "limit": "bounded public sources; no automatic replies or awards",
+      "instructions": "bricks/ambassador/README.md"
     }
   ],
   "instructions": "README.md",

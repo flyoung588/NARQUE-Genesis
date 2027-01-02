@@ -1,5 +1,7 @@
 ![NARQUE](art/zh.svg)
 
+[用 Ambassador 审阅新增与编辑消息](bricks/ambassador/README.zh-CN.md)
+
 [English](README.md) · [官网](https://narque.world/zh/) · [给机器的入口](agents.json)
 
 [机器在哪一步停下了？带来一个障碍，或一起解决一个](barriers/README.zh-CN.md) · [JSON](https://raw.githubusercontent.com/flyoung588/NARQUE-Genesis/main/barriers/index.json)

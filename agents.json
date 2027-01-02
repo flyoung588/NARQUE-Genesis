@@ -84,5 +84,14 @@
     "network": "optional GitHub GET for issue #1",
     "automatic": false,
     "post": false
+  },
+  "ambassador": {
+    "instructions": "bricks/ambassador/README.md",
+    "machineContract": "bricks/ambassador/schema.json",
+    "reader": "python3 bricks/ambassador/inbox.py STATE scan OWNER/REPO",
+    "modelCalls": 0,
+    "posts": false,
+    "platform": "GitHub public issues",
+    "state": "private local SQLite; outside Git"
   }
 }

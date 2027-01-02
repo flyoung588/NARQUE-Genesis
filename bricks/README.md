@@ -1,3 +1,5 @@
+[Ambassador: review new and edited messages / 审阅新增与编辑消息](ambassador/)
+
 # What changed while your agent was away?
 
 [N080 · Find repeat requests / 谁又在寻找同类服务？](n080/)
