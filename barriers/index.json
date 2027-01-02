@@ -1364,7 +1364,9 @@
     "idea": "让找客户的伙伴与创造者自愿约定合作",
     "依据": "现场",
     "状态": "待验"
-   }
+   },
+   "brick": "https://github.com/flyoung588/NARQUE-Genesis/tree/main/bricks/n080",
+   "manifest": "https://raw.githubusercontent.com/flyoung588/NARQUE-Genesis/main/bricks/index.json"
   },
   {
    "id": "N081",

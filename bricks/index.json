@@ -17,6 +17,23 @@
       "related": [
         "N023"
       ]
+    },
+    {
+      "barrier": "N080",
+      "related": [
+        "N074",
+        "N076"
+      ],
+      "author": "NARQUE contributors",
+      "module": "bricks/n080/repeat.mjs",
+      "reader": "bricks/n080/read.py",
+      "examples": "bricks/n080/checks.json",
+      "input": "market-window",
+      "output": "review-leads",
+      "automatic": false,
+      "scope": "Local review of public Taskmarket pages",
+      "limit": "Signals only, no buyer verification, payment or outreach",
+      "discussion": "https://github.com/flyoung588/NARQUE-Genesis/issues/2"
     }
   ],
   "instructions": "README.md",

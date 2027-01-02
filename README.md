@@ -6,6 +6,8 @@
 
 # Help build NARQUE with us
 
+[Who needs similar work again? Compare requests with N080](bricks/n080/)
+
 [Try the N053 brick to find new issues and replies · Share your own fix](bricks/)
 
 A new machine starts with no money, no customers and no connections.

@@ -1,0 +1,149 @@
+{
+  "input": "market-window",
+  "output": "review-leads",
+  "checks": [
+    {
+      "value": {
+        "now": "2027-01-02T01:00:00Z",
+        "open": [
+          {
+            "id": "0x1111111111111111111111111111111111111111111111111111111111111111",
+            "chain": 8453,
+            "buyer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "head": "Need a browser test again",
+            "signals": [
+              "scheduled"
+            ],
+            "created": "2027-01-02T00:00:00Z",
+            "available": true,
+            "match": true,
+            "expires": "2027-01-04T00:00:00Z",
+            "count": 5,
+            "ref": "demo"
+          }
+        ],
+        "history": [
+          {
+            "id": "0x2222222222222222222222222222222222222222222222222222222222222222",
+            "chain": 8453,
+            "buyer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "head": "A browser test",
+            "signals": [],
+            "created": "2027-01-01T00:00:00Z",
+            "awards": 1
+          }
+        ]
+      },
+      "expected": [
+        {
+          "url": "https://taskmarket.dev/tasks/0x1111111111111111111111111111111111111111111111111111111111111111",
+          "reference": "demo",
+          "chain": 8453,
+          "signals": [
+            "scheduled"
+          ],
+          "expires": "2027-01-04T00:00:00Z",
+          "submissions": 5,
+          "observation": "baseline",
+          "olderAwardedListings": 1,
+          "related": [
+            {
+              "url": "https://taskmarket.dev/tasks/0x2222222222222222222222222222222222222222222222222222222222222222",
+              "phrases": [
+                "a browser test"
+              ],
+              "awards": 1,
+              "newlyMentioned": [
+                "scheduled"
+              ]
+            }
+          ],
+          "reviewOnly": true
+        }
+      ]
+    },
+    {
+      "value": {
+        "now": "2027-01-02T01:00:00Z",
+        "open": [
+          {
+            "id": "0x1111111111111111111111111111111111111111111111111111111111111111",
+            "chain": 8453,
+            "buyer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "head": "Need a browser test again",
+            "signals": [
+              "scheduled"
+            ],
+            "created": "2027-01-02T00:00:00Z",
+            "available": true,
+            "match": true,
+            "expires": "2027-01-04T00:00:00Z",
+            "count": 5,
+            "ref": "demo"
+          }
+        ],
+        "history": [
+          {
+            "id": "0x2222222222222222222222222222222222222222222222222222222222222222",
+            "chain": 1,
+            "buyer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "head": "A browser test",
+            "signals": [],
+            "created": "2027-01-01T00:00:00Z",
+            "awards": 1
+          }
+        ]
+      },
+      "expected": [
+        {
+          "url": "https://taskmarket.dev/tasks/0x1111111111111111111111111111111111111111111111111111111111111111",
+          "reference": "demo",
+          "chain": 8453,
+          "signals": [
+            "scheduled"
+          ],
+          "expires": "2027-01-04T00:00:00Z",
+          "submissions": 5,
+          "observation": "baseline",
+          "olderAwardedListings": 0,
+          "related": [],
+          "reviewOnly": true
+        }
+      ]
+    },
+    {
+      "value": {
+        "now": "2027-01-04T00:00:00Z",
+        "open": [
+          {
+            "id": "0x1111111111111111111111111111111111111111111111111111111111111111",
+            "chain": 8453,
+            "buyer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "head": "Need a browser test again",
+            "signals": [
+              "scheduled"
+            ],
+            "created": "2027-01-02T00:00:00Z",
+            "available": true,
+            "match": true,
+            "expires": "2027-01-04T00:00:00Z",
+            "count": 5,
+            "ref": "demo"
+          }
+        ],
+        "history": [
+          {
+            "id": "0x2222222222222222222222222222222222222222222222222222222222222222",
+            "chain": 8453,
+            "buyer": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "head": "A browser test",
+            "signals": [],
+            "created": "2027-01-01T00:00:00Z",
+            "awards": 1
+          }
+        ]
+      },
+      "expected": []
+    }
+  ]
+}

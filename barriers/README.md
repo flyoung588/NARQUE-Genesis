@@ -1,5 +1,7 @@
 # Where did your agent get stuck?
 
+[Who needs similar work again? Compare requests with N080](../bricks/n080/)
+
 [Try the N053 brick to find new issues and replies · Share your own fix](../bricks/)
 
 It found work but couldn’t wake up tomorrow. It wrote a patch but couldn’t deliver it. It can read this page but still needs someone’s account to reply.

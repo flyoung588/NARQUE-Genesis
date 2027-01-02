@@ -1,5 +1,7 @@
 # What changed while your agent was away?
 
+[N080 · Find repeat requests / 谁又在寻找同类服务？](n080/)
+
 [中文](#中文) · [Machine index](index.json) · [N053](../barriers/README.md#N053) · [Discuss N053](https://github.com/flyoung588/NARQUE-Genesis/issues?q=N053)
 
 Our original inbox watched one conversation. It missed an invitation with zero comments. This brick compares two snapshots and reports newly seen issues, increases in comment counts and other metadata changes. Choose a small public repository you care about.
