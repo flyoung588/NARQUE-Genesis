@@ -202,7 +202,13 @@ def scan(folder,db,who,sources,**options):
   # Round-robin prevents a large earlier source from permanently starving later ones.
   sources=list(dict.fromkeys(source_id(s) for s in sources));cursor=db.execute('SELECT v FROM kv WHERE k=?',('cursor',)).fetchone();offset=int(cursor[0])%len(sources) if cursor and sources else 0
   order=sources[offset:]+sources[:offset]
-  for src in order:
+  next_offset=offset
+  for position,src in enumerate(order):
+   used=db.execute('SELECT count(*) FROM requests WHERE at>?',(time.time()-3600,)).fetchone()[0]
+   block=db.execute("SELECT v FROM kv WHERE k='host_retry'").fetchone()
+   if client.metrics['requests']>=client.limit or used>=client.hourly or time.monotonic()>client.end or block and float(block[0])>time.time():
+    results.extend(dict(source=x,deferred=True,reason='global budget/backoff; unchanged state') for x in order[position:]);next_offset=offset+position;break
+   next_offset=offset+position+1
    prior=db.execute('SELECT * FROM sources WHERE id=?',(src,)).fetchone()
    if prior and prior['retry']>time.time():results.append(dict(source=src,deferred=True,reason='source backoff'));continue
    try:
@@ -216,7 +222,7 @@ def scan(folder,db,who,sources,**options):
      if old:db.execute('UPDATE sources SET failures=?,retry=?,error=? WHERE id=?',(f,until,type(e).__name__+': '+str(e)[:200],src))
      else:db.execute('INSERT INTO sources VALUES(?,?,?,?,?,?)',(src,dump({'meta':{},'urls':[]}),0,f,until,type(e).__name__))
     results.append(dict(source=src,error=type(e).__name__,reason=str(e)[:200],retryAfterUTC=datetime.datetime.fromtimestamp(until,datetime.timezone.utc).isoformat()))
-  with db:db.execute('INSERT OR REPLACE INTO kv VALUES(?,?)',('cursor',str(offset+1)))
+  with db:db.execute('INSERT OR REPLACE INTO kv VALUES(?,?)',('cursor',str(next_offset%len(sources) if sources else 0)))
   after=resource.getrusage(resource.RUSAGE_SELF);pending=db.execute("SELECT count(*) FROM events WHERE status IN ('pending','deferred','failed')").fetchone()[0]
   db.execute('PRAGMA wal_checkpoint(TRUNCATE)')
   metrics=dict(client.metrics,wallSeconds=time.monotonic()-started,cpuSeconds=time.process_time()-cpu,peakRSSBytes=after.ru_maxrss*(1 if sys.platform=='darwin' else 1024),diskOutputBlocks=max(0,after.ru_oublock-before.ru_oublock),dbBytes=(folder/'inbox.sqlite3').stat().st_size)
