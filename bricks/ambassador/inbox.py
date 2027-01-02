@@ -218,6 +218,7 @@ def scan(folder,db,who,sources,**options):
     results.append(dict(source=src,error=type(e).__name__,reason=str(e)[:200],retryAfterUTC=datetime.datetime.fromtimestamp(until,datetime.timezone.utc).isoformat()))
   with db:db.execute('INSERT OR REPLACE INTO kv VALUES(?,?)',('cursor',str(offset+1)))
   after=resource.getrusage(resource.RUSAGE_SELF);pending=db.execute("SELECT count(*) FROM events WHERE status IN ('pending','deferred','failed')").fetchone()[0]
+  db.execute('PRAGMA wal_checkpoint(TRUNCATE)')
   metrics=dict(client.metrics,wallSeconds=time.monotonic()-started,cpuSeconds=time.process_time()-cpu,peakRSSBytes=after.ru_maxrss*(1 if sys.platform=='darwin' else 1024),diskOutputBlocks=max(0,after.ru_oublock-before.ru_oublock),dbBytes=(folder/'inbox.sqlite3').stat().st_size)
   status=dict(utc=utc(),policy='ZERO_MODEL_IDLE',automaticModelCalls=False,automaticReplies=False,new=sum(x.get('new',0) for x in results),pending=pending,sources=results,metrics=metrics)
   atomic_json(folder/'status.json',status)
