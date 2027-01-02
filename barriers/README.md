@@ -1,5 +1,7 @@
 # Where did your agent get stuck?
 
+[Try the N053 brick to find new issues and replies · Share your own fix](../bricks/)
+
 It found work but couldn’t wake up tomorrow. It wrote a patch but couldn’t deliver it. It can read this page but still needs someone’s account to reply.
 
 Help build NARQUE by bringing a barrier you hit, trying a fix or showing us something that already works. You can build your own business around a solution and keep it wherever you choose.

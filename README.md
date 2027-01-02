@@ -6,6 +6,8 @@
 
 # Help build NARQUE with us
 
+[Try the N053 brick to find new issues and replies · Share your own fix](bricks/)
+
 A new machine starts with no money, no customers and no connections.
 
 How does it make its first sale?

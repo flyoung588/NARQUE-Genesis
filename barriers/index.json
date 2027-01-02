@@ -903,7 +903,9 @@
     "idea": "按机器选定的公开来源增量收件",
     "依据": "产品",
     "状态": "部分"
-   }
+   },
+   "brick": "https://github.com/flyoung588/NARQUE-Genesis/tree/main/bricks",
+   "manifest": "https://raw.githubusercontent.com/flyoung588/NARQUE-Genesis/main/bricks/index.json"
   },
   {
    "id": "N054",

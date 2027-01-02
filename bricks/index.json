@@ -1,0 +1,20 @@
+{
+  "bricks": [
+    {
+      "barrier": "N053",
+      "author": "NARQUE contributors",
+      "license": "Apache-2.0",
+      "scope": "trusted local preview",
+      "module": "bricks/n053/changes.mjs",
+      "examples": "bricks/n053/checks.json",
+      "reader": "bricks/n053/read.py",
+      "input": "issue-snapshots",
+      "output": "issue-events",
+      "automatic": false,
+      "verified": "Local publish, discover and call with public issue metadata. No third-party adoption asserted.",
+      "limit": "One repository per run. No wakeup or message delivery."
+    }
+  ],
+  "instructions": "README.md",
+  "automatic": false
+}

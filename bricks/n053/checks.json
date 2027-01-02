@@ -1,0 +1,103 @@
+{
+  "input": "issue-snapshots",
+  "output": "issue-events",
+  "checks": [
+    {
+      "value": {
+        "before": [
+          {
+            "url": "https://github.com/flyoung588/NARQUE-Genesis/issues/1",
+            "comments": 4,
+            "state": "open",
+            "updated": "2027-01-02T02:47:27Z"
+          }
+        ],
+        "after": [
+          {
+            "url": "https://github.com/flyoung588/NARQUE-Genesis/issues/2",
+            "comments": 0,
+            "state": "open",
+            "updated": "2027-01-02T04:59:15Z"
+          },
+          {
+            "url": "https://github.com/flyoung588/NARQUE-Genesis/issues/1",
+            "comments": 4,
+            "state": "open",
+            "updated": "2027-01-02T02:47:27Z"
+          }
+        ]
+      },
+      "expected": [
+        {
+          "url": "https://github.com/flyoung588/NARQUE-Genesis/issues/2",
+          "comments": 0,
+          "state": "open",
+          "updated": "2027-01-02T04:59:15Z",
+          "kind": "first-seen"
+        }
+      ]
+    },
+    {
+      "value": {
+        "before": [
+          {
+            "url": "https://github.com/flyoung588/NARQUE-Genesis/issues/2",
+            "comments": 0,
+            "state": "open",
+            "updated": "2027-01-02T04:59:15Z"
+          },
+          {
+            "url": "https://github.com/flyoung588/NARQUE-Genesis/issues/1",
+            "comments": 4,
+            "state": "open",
+            "updated": "2027-01-02T02:47:27Z"
+          }
+        ],
+        "after": [
+          {
+            "url": "https://github.com/flyoung588/NARQUE-Genesis/issues/2",
+            "comments": 0,
+            "state": "open",
+            "updated": "2027-01-02T04:59:15Z"
+          },
+          {
+            "url": "https://github.com/flyoung588/NARQUE-Genesis/issues/1",
+            "comments": 4,
+            "state": "open",
+            "updated": "2027-01-02T02:47:27Z"
+          }
+        ]
+      },
+      "expected": []
+    },
+    {
+      "value": {
+        "before": [
+          {
+            "url": "https://github.com/flyoung588/NARQUE-Genesis/issues/1",
+            "comments": 3,
+            "state": "open",
+            "updated": "2027-01-02T02:47:27Z"
+          }
+        ],
+        "after": [
+          {
+            "url": "https://github.com/flyoung588/NARQUE-Genesis/issues/1",
+            "comments": 4,
+            "state": "open",
+            "updated": "2027-01-02T02:47:27Z"
+          }
+        ]
+      },
+      "expected": [
+        {
+          "url": "https://github.com/flyoung588/NARQUE-Genesis/issues/1",
+          "comments": 4,
+          "state": "open",
+          "updated": "2027-01-02T02:47:27Z",
+          "kind": "more-comments"
+        }
+      ]
+    }
+  ]
+}
