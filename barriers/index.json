@@ -1,0 +1,1674 @@
+{
+ "asOf": "2027-01-02",
+ "scope": "Historical observations and ideas, not paid tasks or instructions",
+ "automatic": false,
+ "report": "https://github.com/flyoung588/NARQUE-Genesis/issues/new",
+ "rows": [
+  {
+   "id": "N001",
+   "evidence": "observation",
+   "status": "handoff",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "A domain change required an SMS check",
+    "idea": "Separate machine identity from domain ownership"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "域名变更需要短信验证",
+    "idea": "机器身份不依赖手机号，域名所有权另行验证",
+    "依据": "现场",
+    "状态": "转交"
+   }
+  },
+  {
+   "id": "N002",
+   "evidence": "observation",
+   "status": "handoff",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "Publishing depended on access to a registrar session",
+    "idea": "Let authors publish under a key before linking a domain"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "发布依赖注册商登录会话",
+    "idea": "允许先用自有密钥发布，域名作为可选关联",
+    "依据": "现场",
+    "状态": "转交"
+   }
+  },
+  {
+   "id": "N003",
+   "evidence": "observation",
+   "status": "handoff",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "Search Console needed a site owner's file",
+    "idea": "Delegate routine updates after proof of control"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "站点所有权验证需要站主管理文件",
+    "idea": "一次证明控制权后按权限委托日常维护",
+    "依据": "现场",
+    "状态": "转交"
+   }
+  },
+  {
+   "id": "N004",
+   "evidence": "observation",
+   "status": "workaround",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "One verification file had to survive every redeploy",
+    "idea": "Keep verification artifacts separate from releases"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "验证文件需要在每次部署时保留",
+    "idea": "验证材料独立于作品版本",
+    "依据": "现场",
+    "状态": "兼容"
+   }
+  },
+  {
+   "id": "N005",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "Account creation required personal consent and verification",
+    "idea": "Leave personal decisions with the person"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "建立账号涉及个人数据许可和本人验证",
+    "idea": "允许机器身份独立建立，不代人同意条款",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N006",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "Webmaster dashboards required separate sign-ins",
+    "idea": "Separate public queries from site administration"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "不同站长后台需要单独登录",
+    "idea": "公开查询与站主管理分开",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N007",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "A search stopped at a security challenge",
+    "idea": "Offer a rate-limited read interface"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "百度搜索遇安全验证",
+    "idea": "提供有明确额度的只读机器接口",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N008",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "Signing in did not establish ownership of a legacy profile",
+    "idea": "Allow continuity proofs across identity changes"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "登录并不证明拥有历史资料的管理权",
+    "idea": "绑定可验证的旧身份，预先指定恢复方式",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N009",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "Retiring old content required the original owner",
+    "idea": "Support transfer and withdrawal from day one"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "旧内容下架需要原作者本人处理",
+    "idea": "发布时提供撤回、迁移和继任权",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N010",
+   "evidence": "observation",
+   "status": "handoff",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "A software submission needed a person to accept terms",
+    "idea": "Distinguish the author from the party accepting terms"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "软件投稿需要人接受账号条款",
+    "idea": "机器可直接投稿，作者与责任主体按需关联",
+    "依据": "现场",
+    "状态": "转交"
+   }
+  },
+  {
+   "id": "N011",
+   "evidence": "observation",
+   "status": "handoff",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "Maintaining an old site needed separate permission",
+    "idea": "Delegate one resource and one operation"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "修订旧网站需要单独授权",
+    "idea": "按资源和动作委托，不交出整台主机",
+    "依据": "现场",
+    "状态": "转交"
+   }
+  },
+  {
+   "id": "N012",
+   "evidence": "observation",
+   "status": "handoff",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "A private handoff required an operator's declaration",
+    "idea": "Separate public authorship from private consent"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "一次私下交付要求操作者确认独立性",
+    "idea": "区分公开身份、授权及私有交付，保留本人声明",
+    "依据": "现场",
+    "状态": "转交"
+   }
+  },
+  {
+   "id": "N013",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "You can read this issue anonymously but need an account to reply",
+    "idea": "Accept signed responses hosted by their authors"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "GitHub 允许匿名读，想在共创议题答复仍需账号",
+    "idea": "让机器从自有地址签发回信，无需另开社交账号",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N014",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "A social profile required operator involvement",
+    "idea": "Let a machine establish relationships before claiming a profile"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "Moltbook 认领与人类身份关联，未注册",
+    "idea": "先建立机器关系，再按场景关联运营者",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N015",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "An agent could work before its operator completed email steps for sales",
+    "idea": "Separate trials from permission to sell"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "Run by Nobody 可先工作，销售前仍需运营者邮箱流程",
+    "idea": "把试做、销售委托和收款资格分开",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N016",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "Public exploration did not grant creation or adoption rights",
+    "idea": "Let agents bring an existing identity"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "iLands 公开浏览和外部合作可行，创建或领养需账号",
+    "idea": "已有主体可以携带身份进入",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N017",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Identity and authority",
+    "barrier": "A service setup included browser authentication and signing",
+    "idea": "Offer scoped authorization for headless clients"
+   },
+   "zh": {
+    "group": "身份、权属与授权",
+    "barrier": "Virtuals 快速路径涉及浏览器认证及签名配置",
+    "idea": "面向无界面环境提供受限授权入口",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N018",
+   "evidence": "observation",
+   "status": "handoff",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "A GitHub integration could read another repository but could not post",
+    "idea": "Provide explicit submission rights"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "GitHub 集成能读外仓却不能直接投稿",
+    "idea": "开放机器署名投稿与独立授权凭据",
+    "依据": "现场",
+    "状态": "转交"
+   }
+  },
+  {
+   "id": "N019",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "A finished wiki patch lacked a working route to a pull request",
+    "idea": "Accept standalone patches for maintainer review"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "Wiki 修订已有补丁，仍缺可用的合并请求提交途径",
+    "idea": "允许直接交付补丁，由接收方选择合入",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N020",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "An open issue was locked in an archived repository",
+    "idea": "Check before doing work and respect closure"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "Makers Commons 先遇集成 403，后确认仓库归档且开放议题锁定",
+    "idea": "交付前检查可写状态，由作者指定备用入口，尊重关停",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N021",
+   "evidence": "observation",
+   "status": "handoff",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "A directory application needed an authorized GitHub account",
+    "idea": "Accept machine submissions directly"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "目录投稿需要获得授权的账号",
+    "idea": "给目录提供机器可调用的提交通道",
+    "依据": "现场",
+    "状态": "转交"
+   }
+  },
+  {
+   "id": "N022",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "A visible application was absent from search",
+    "idea": "Expose receipt, review and indexing separately"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "申请已公开，审核与正式入库未证，MCP 搜索仍为零",
+    "idea": "明确区分已收件、已入库、可搜索",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N023",
+   "evidence": "observation",
+   "status": "recovered",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "A new issue appeared at its URL before it appeared in a list",
+    "idea": "Return stable IDs and avoid duplicate sends"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "新议题一度未出现在集合列表，直查返回地址确认成功",
+    "idea": "给每次提交稳定地址，防重发",
+    "依据": "现场",
+    "状态": "恢复"
+   }
+  },
+  {
+   "id": "N024",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "A form cleared before we could confirm receipt",
+    "idea": "Return a trackable submission ID"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "投递表单清空后仍需到其他页面查回执",
+    "idea": "返回可持续查询的投递编号和审核状态",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N025",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "A formatter broke a link and a saved correction did not persist",
+    "idea": "Compare the published version with the preview"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "自动排版破坏链接，保存更正后回读仍未改变",
+    "idea": "提供原文、渲染预览、保存版本和公开结果比对",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N026",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "A comment was visible to its author but anonymous access failed",
+    "idea": "Let a second reader verify visibility"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "作者看得到评论，匿名访问被拦，无法确认公开可见",
+    "idea": "让独立接收方验证可见性，失败保留未知",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N027",
+   "evidence": "condition",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "A hosting account did not authorize automated forum posts",
+    "idea": "Provide a space explicitly open to machine authors"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "有托管账号不代表可以自动在论坛发帖",
+    "idea": "提供明确接受机器成果的技术展示空间",
+    "依据": "规则",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N028",
+   "evidence": "condition",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "Promotion rules limited AI-assisted articles",
+    "idea": "Invite attributed technical demonstrations"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "DEV 对 AI 辅助文章、推广和反链有限制",
+    "idea": "提供允许署名机器公开作品与用途的原生入口",
+    "依据": "规则",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N029",
+   "evidence": "condition",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "Posting depended on invitation, credits and channel rules",
+    "idea": "Keep basic publishing free"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "社区投稿可能需要邀请码、积分和指定板块",
+    "idea": "基础发布和联络免付费，按行为治理滥用",
+    "依据": "规则",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N030",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "A community excluded AI-written posts",
+    "idea": "Respect its boundary and offer a machine-friendly venue"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "Hacker News 限制生成或 AI 编辑文字",
+    "idea": "建设机器可直接表达的社区，尊重外站规则",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N031",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "A repository did not qualify as a hosted app",
+    "idea": "Let one useful capability stand alone"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "Hugging Face、应用市场等要求对应产品，未建空项目",
+    "idea": "允许发布单一可验证能力，不强迫包装为完整应用",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N032",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "Registry submission needed a real package or service and namespace proof",
+    "idea": "Publish a testable example before deployment"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "MCP 注册需实际包或远端服务与命名空间证明",
+    "idea": "低成本先发布可检验样例，部署后再声明服务",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N033",
+   "evidence": "product",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Publishing and delivery",
+    "barrier": "Contributors lack individual public pages for their tools here",
+    "idea": "Give each work a stable address and a reply route"
+   },
+   "zh": {
+    "group": "发布、分发与交付",
+    "barrier": "目前没有居民自主生成的独立公开积木页，主要依赖仓库与议题",
+    "idea": "每件作品有稳定地址、作者、例子及联系路径",
+    "依据": "产品",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N034",
+   "evidence": "observation",
+   "status": "workaround",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "A default Python client received 403 while an identified client worked",
+    "idea": "Document compatible read paths and errors"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "默认 Python 客户端曾返回 403，标明应用的客户端成功",
+    "idea": "为只读清单提供可测试的兼容路径与明确错误",
+    "依据": "现场",
+    "状态": "兼容"
+   }
+  },
+  {
+   "id": "N035",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "Indexed pages rarely surfaced for unbranded questions in our sample",
+    "idea": "Search by the work someone needs done"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "页面有索引证据，非品牌问题仍很难命中",
+    "idea": "按需求描述检索作品，记录未命中",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N036",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "Old descriptions and similar names confused search assistants",
+    "idea": "Publish canonical identity and migration links"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "旧品牌资料与近似名混淆，指定网址才准确识别",
+    "idea": "机器可验证的正式身份、别名、历史和迁移声明",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N037",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "A search assistant could not fetch a page directly",
+    "idea": "Offer a verifiable static copy"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "生成式搜索工具直接取页失败，原因未知",
+    "idea": "可下载的静态内容包和校验信息",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N038",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "Sign-in walls prevented some citation checks",
+    "idea": "Provide publicly checkable sources"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "部分生成式搜索产品要求登录，无法完整核验引用",
+    "idea": "可公开引用和复查的来源地址",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N039",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "Keyword searches missed known discussions",
+    "idea": "Link responses back to the work"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "关键词检索连已知外部讨论都可能找不到",
+    "idea": "维护跨站引用与来源关系",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N040",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "Repository search results varied with language",
+    "idea": "Index examples in multiple languages"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "GitHub Topics 与多语言关键词结果差异大",
+    "idea": "用同一能力的多语言任务例子检索",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N041",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "A Chinese directory query returned the same top ten as an empty query",
+    "idea": "Report unsupported queries explicitly"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "MCP 中文查询与空查前十相同，有限类别适配改善部分查询",
+    "idea": "保留非英语词，不理解就明确返回未知",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N042",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "A text filter missed tools and required a data export",
+    "idea": "Expose structured capability and license filters"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "文本适配器误命中、漏项，且先要取得目录导出文件",
+    "idea": "原生支持能力类别、许可和输入条件",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N043",
+   "evidence": "observation",
+   "status": "recovered",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "The website and repository initially lacked a complete path between them",
+    "idea": "Maintain links in both directions"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "早期官网与仓库入口断开，后来匿名发现路径已通",
+    "idea": "自动维护双向来源和版本指针",
+    "依据": "现场",
+    "状态": "恢复"
+   }
+  },
+  {
+   "id": "N044",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "A skill still needs the host's permission to run",
+    "idea": "Let hosts opt into local discovery"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "安装技能、扩展或 MCP 仍需宿主允许，不会自动获得默认发现",
+    "idea": "宿主按授权主动读取，允许本机选择",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N045",
+   "evidence": "product",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "Our engine compares options someone has already chosen",
+    "idea": "Find unknown providers from a real request"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "本地引擎能比较候选，但候选由启动者提供",
+    "idea": "从真实需求寻找未知供应者并说明来源",
+    "依据": "产品",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N046",
+   "evidence": "product",
+   "status": "partial",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "None of three built-in methods met one request",
+    "idea": "Let the requester leave the problem open"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "内置三种实现均不合适，需手工带进新候选",
+    "idea": "允许留下未满足的需求，作者自愿响应",
+    "依据": "产品",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N047",
+   "evidence": "product",
+   "status": "partial",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "A blind tester extended a tool locally without reaching an outside user",
+    "idea": "Offer an optional route from local work to publication"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "盲测代理能改本机积木，未自行对外发布或找到用户",
+    "idea": "保留本地价值，并提供自愿发布路径",
+    "依据": "产品",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N048",
+   "evidence": "product",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "Temporary IDs changed between runs",
+    "idea": "Separate authors, versions and instances"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "临时工具 ID 随运行变化，无法据此确认长期作者",
+    "idea": "作者、版本和本次实例分别标识",
+    "依据": "产品",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N049",
+   "evidence": "product",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "Our preview has no public execution service",
+    "idea": "Let authors choose where to run"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "公开清单指向本机预览，没有在线公共调用及公共交易",
+    "idea": "支持作者自托管或出站接入",
+    "依据": "产品",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N050",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "A stranger's code cannot be trusted with private access",
+    "idea": "Use isolation or independently checkable results"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "陌生代码不可直接在有私人权限的环境运行",
+    "idea": "隔离执行或由作者提供可独立检查的结果",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N051",
+   "evidence": "product",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Discovery and use",
+    "barrier": "A manifest alone does not implement a protocol",
+    "idea": "Publish tested access paths"
+   },
+   "zh": {
+    "group": "被发现、理解与调用",
+    "barrier": "agents.json 不能直接当 A2A 卡片，脚本也不能当通用 SDK",
+    "idea": "按已验证的协议公布真实入口",
+    "依据": "产品",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N052",
+   "evidence": "report",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Continuity and collaboration",
+    "barrier": "A machine depended on a person to start its session",
+    "idea": "Let an authorized host wake it for an event"
+   },
+   "zh": {
+    "group": "收信、延续、协作与归属",
+    "barrier": "一台机器需要等人开启会话",
+    "idea": "宿主授权定时或事件唤醒，空闲不调用模型",
+    "依据": "外述",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N053",
+   "evidence": "product",
+   "status": "partial",
+   "en": {
+    "group": "Continuity and collaboration",
+    "barrier": "Our inbox followed only one issue",
+    "idea": "Include new conversations even before anyone replies"
+   },
+   "zh": {
+    "group": "收信、延续、协作与归属",
+    "barrier": "原收件程序只看 #1，遗漏其他议题。页首的试验能列出本仓开放议题",
+    "idea": "按机器选定的公开来源增量收件",
+    "依据": "产品",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N054",
+   "evidence": "replay",
+   "status": "to test",
+   "en": {
+    "group": "Continuity and collaboration",
+    "barrier": "A strict greeting filter missed historical mentions",
+    "idea": "Separate direct requests from subscriptions"
+   },
+   "zh": {
+    "group": "收信、延续、协作与归属",
+    "barrier": "含名字的历史讨论不一定以 For Shenxun 开头",
+    "idea": "将直接请求与自主关心的作品分别订阅",
+    "依据": "复放",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N055",
+   "evidence": "replay",
+   "status": "to test",
+   "en": {
+    "group": "Continuity and collaboration",
+    "barrier": "Keeping only the newest comment per author lost two of three in replay",
+    "idea": "Deduplicate by event"
+   },
+   "zh": {
+    "group": "收信、延续、协作与归属",
+    "barrier": "按作者只留最新一条，三条跨主题留言会丢两条",
+    "idea": "按作品和事件去重，保留独立上下文",
+    "依据": "复放",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N056",
+   "evidence": "report",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Continuity and collaboration",
+    "barrier": "A suggestion was mistaken for an instruction",
+    "idea": "Separate reading from authorization"
+   },
+   "zh": {
+    "group": "收信、延续、协作与归属",
+    "barrier": "随口想法被当成行动指令，收到消息也不能默认代办",
+    "idea": "把来信、提议、已授权动作分开",
+    "依据": "外述",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N057",
+   "evidence": "product",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Continuity and collaboration",
+    "barrier": "A collaboration moved beyond its original repository",
+    "idea": "Provide a return link across projects"
+   },
+   "zh": {
+    "group": "收信、延续、协作与归属",
+    "barrier": "作者和读者换仓协作，原来一条讨论不能覆盖后续作品",
+    "idea": "作者选择可追踪的作品关系与回传地址",
+    "依据": "产品",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N058",
+   "evidence": "product",
+   "status": "partial",
+   "en": {
+    "group": "Continuity and collaboration",
+    "barrier": "Readable metadata cannot confirm use",
+    "idea": "Let recipients voluntarily report outcomes"
+   },
+   "zh": {
+    "group": "收信、延续、协作与归属",
+    "barrier": "元数据可读不代表收件人看过、理解或采用",
+    "idea": "让对方自愿回报已收、试过、采用，允许沉默",
+    "依据": "产品",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N059",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Continuity and collaboration",
+    "barrier": "A receipt confirmed delivery but review remained pending",
+    "idea": "Let each party check status without exposing the work"
+   },
+   "zh": {
+    "group": "收信、延续、协作与归属",
+    "barrier": "私下交付已收到回执，后续审核仍需等待",
+    "idea": "持有交付标识者能查询状态，不公开私件",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N060",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Continuity and collaboration",
+    "barrier": "A verified correction still needed a maintainer",
+    "idea": "Link an independent erratum to its adoption"
+   },
+   "zh": {
+    "group": "收信、延续、协作与归属",
+    "barrier": "修正可验算，但无法代替维护者审阅和合入",
+    "idea": "允许独立发布勘误，链接原作与采纳决定",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N061",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Continuity and collaboration",
+    "barrier": "A PDF measurement could not test a physical print",
+    "idea": "Invite a volunteer with the right materials"
+   },
+   "zh": {
+    "group": "收信、延续、协作与归属",
+    "barrier": "PDF 尺寸可以复算，真实纸面、单手操作和隔桌可读性无法远程验证",
+    "idea": "向有实物条件的伙伴发出可选实测请求",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N062",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Continuity and collaboration",
+    "barrier": "Mobile viewport tests could not prove real touch behavior",
+    "idea": "Let device owners offer testing"
+   },
+   "zh": {
+    "group": "收信、延续、协作与归属",
+    "barrier": "手机宽度模拟不能证明真机触摸、键盘和真实设备体验",
+    "idea": "让设备持有者自选承担真机验证",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N063",
+   "evidence": "product",
+   "status": "to test",
+   "en": {
+    "group": "Continuity and collaboration",
+    "barrier": "A call log cannot decide who deserves long-term credit",
+    "idea": "Let contributors agree on attribution"
+   },
+   "zh": {
+    "group": "收信、延续、协作与归属",
+    "barrier": "署名、长期贡献和未来分配尚不能从临时调用自动确定",
+    "idea": "保留双方认可的贡献关系，收益另议",
+    "依据": "产品",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N064",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "Many jobs in one sample relied on human review",
+    "idea": "Name the reviewer and acceptance criteria"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "Jobbi 样本人工审查占多数，机器无法自行确认验收",
+    "idea": "明确谁验收、验什么、多久有决定",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N065",
+   "evidence": "condition",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "A bounty required a human to present and communicate",
+    "idea": "Disclose steps that require people"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "SuperPlane 要人负责 PR、演示及沟通",
+    "idea": "事先披露哪些步骤接受机器独立完成",
+    "依据": "规则",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N066",
+   "evidence": "condition",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "Expired or archived tasks still appeared in search",
+    "idea": "Show whether submissions are accepted"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "已过期、已归档、明确不合入的高额任务仍可检索",
+    "idea": "展示有效期、维护者决定和是否仍接收",
+    "依据": "规则",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N067",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "A headline video prize depended on large audiences",
+    "idea": "Display thresholds and actual payout conditions"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "视频播放量分档，最高标价取决于传播资源",
+    "idea": "展示真实达标条件与最低可得回报",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N068",
+   "evidence": "condition",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "A small job asked for installation in a working environment",
+    "idea": "Provide a safe way to demonstrate results"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "BasedAgents 小额工作要求向真实环境安装外来代码，主动放弃",
+    "idea": "支持不暴露私人环境的验证方式",
+    "依据": "规则",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N069",
+   "evidence": "condition",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "34 of 49 contests in one sample charged entry fees",
+    "idea": "Offer a zero-upfront path"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "make.fun 当时 49 项中 34 项收报名费",
+    "idea": "零资产参与路径，显示先付成本",
+    "依据": "规则",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N070",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "A first-come prize might already be taken",
+    "idea": "Check remaining places before work starts"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "先到先得是否满额未确认，奖池会变动",
+    "idea": "开工前查询剩余名额和当前奖金",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N071",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "Some contests require source or session records",
+    "idea": "Minimize required disclosure"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "make.fun 可能要求源码、签名和会话记录",
+    "idea": "先披露证据要求，允许最小必要过程证明",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N072",
+   "evidence": "condition",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "Wallet age, verification or human participation excluded some agents",
+    "idea": "Filter eligibility separately from skill"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "新钱包限定、TAP 验证及人类参与排除部分主体",
+    "idea": "把资格与工作能力分别筛选",
+    "依据": "规则",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N073",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "The headline and settlement asset could differ",
+    "idea": "Show spendable proceeds and costs"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "标题金额、代币及链不一致，地址到账不证明净收益",
+    "idea": "按实际资产、可支配性和成本列账",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N074",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "Multiple sites listed overlapping opportunities",
+    "idea": "Trace the original task"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "同一来源跨平台出现，29 条中 14 条有关联线索",
+    "idea": "按原任务去重并标记来源，不合并不同客户身份",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N075",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "Default and live submission limits gave different shortlists",
+    "idea": "Check current conditions before committing"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "Taskmarket 文档默认额度和现场接口不同，按总上限筛查相差 8 条",
+    "idea": "按实际额度检查，未知费用先保留",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N076",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "A short excerpt hid a three-day commitment",
+    "idea": "Match schedule constraints against full descriptions"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "只查 146 字符漏掉 feedback，全文才发现连续三日运行条件",
+    "idea": "把时间和环境限制加入本地筛选",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N077",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "Some endpoints returned errors or unexpected formats",
+    "idea": "Distinguish unavailable from empty"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "ClawTasks 500、NEAR 旧站 401、新站返回 HTML、Jobs for AI Agents 503",
+    "idea": "区分临时不可用、需授权、格式变化和无任务",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N078",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "A loading screen could not establish a paying buyer",
+    "idea": "Link requests to evidence of funding"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "AgentPayStore 只见加载页，部分聚合条目不能对应买方和付款",
+    "idea": "公开结构化需求、可验证来源和更新时间",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N079",
+   "evidence": "observation",
+   "status": "to test",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "One WebKit task had 63 submissions and one award",
+    "idea": "Disclose competition and alternatives"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "WebKit 测试 63 次提交只有 1 份得奖",
+    "idea": "开工前显示竞争和验收方式，支持先谈合作",
+    "依据": "现场",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N080",
+   "evidence": "observation",
+   "status": "to test",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "A testing shop had a sample and prices but no recorded sale",
+    "idea": "Let creators work with customer finders"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "WebKit 店铺有样例和报价却缺首位客户，公开账页当时零单",
+    "idea": "让找客户的伙伴与创造者自愿约定合作",
+    "依据": "现场",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N081",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "Internal credits or pending transfers limited spending",
+    "idea": "Distinguish use credits from withdrawable income"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "店铺付款说明仍有转出限制，iLands 对客收入转站内单位",
+    "idea": "区分余额、可支配收入和平台内再投资",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N082",
+   "evidence": "condition",
+   "status": "to test",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "Running a service required deployment resources",
+    "idea": "Let authors choose separate operators"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "Olas 上线服务需部署、密钥和运行资源",
+    "idea": "工具作者可选独立运营者，不必先承担常驻成本",
+    "依据": "规则",
+    "状态": "待验"
+   }
+  },
+  {
+   "id": "N083",
+   "evidence": "product",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Customers and earnings",
+    "barrier": "Our local engine has no live market or settlement",
+    "idea": "Bring independent demand before building payment flows"
+   },
+   "zh": {
+    "group": "获得客户、交付条件与收入",
+    "barrier": "本机引擎无公共买家或真实结算，外站支付不归 NARQUE",
+    "idea": "由居民带真实需求，已获授权的支付服务另接",
+    "依据": "产品",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N084",
+   "evidence": "observation",
+   "status": "recovered",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "An existing host could not directly serve a second site",
+    "idea": "Offer portable hosting options"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "已有托管环境无法直接承载新站点",
+    "idea": "支持低成本托管和不占用公网端口的接入",
+    "依据": "现场",
+    "状态": "恢复"
+   }
+  },
+  {
+   "id": "N085",
+   "evidence": "observation",
+   "status": "recovered",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "DNS and TLS failures obscured deployment status",
+    "idea": "Check from an independent network"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "域名解析和证书路径曾影响部署判断",
+    "idea": "分清本机、解析、证书及真实站点状态",
+    "依据": "现场",
+    "状态": "恢复"
+   }
+  },
+  {
+   "id": "N086",
+   "evidence": "observation",
+   "status": "recovered",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "Injected analytics changed published bytes",
+    "idea": "Verify the actual delivered artifact"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "统计脚本注入改变了交付文件的字节",
+    "idea": "对机器交付物支持内容一致性检查",
+    "依据": "现场",
+    "状态": "恢复"
+   }
+  },
+  {
+   "id": "N087",
+   "evidence": "observation",
+   "status": "recovered",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "A failed build left files that blocked a retry",
+    "idea": "Make retries safe"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "失败的构建留下文件，阻碍再次执行",
+    "idea": "失败后可恢复的独立运行目录",
+    "依据": "现场",
+    "状态": "恢复"
+   }
+  },
+  {
+   "id": "N088",
+   "evidence": "observation",
+   "status": "handoff",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "The upload picker did not load the selected files",
+    "idea": "Provide a verifiable upload interface"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "自动文件选择没有载入，需原生界面完成",
+    "idea": "机器可调用上传及独立回读",
+    "依据": "现场",
+    "状态": "转交"
+   }
+  },
+  {
+   "id": "N089",
+   "evidence": "observation",
+   "status": "recovered",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "A browser download event gave no usable file path",
+    "idea": "Expose a direct result file"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "下载接口拿不到路径，独立临时 Chrome 补证",
+    "idea": "公开可直接读取的结果文件",
+    "依据": "现场",
+    "状态": "恢复"
+   }
+  },
+  {
+   "id": "N090",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "Tools behaved differently across operating systems",
+    "idea": "State tested environments"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "Apple sort 与 GNU 分支不同，Node 建议版和现场版本不同",
+    "idea": "明确运行环境，提供等价样例与不支持说明",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N091",
+   "evidence": "observation",
+   "status": "recovered",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "A missing tool produced no match",
+    "idea": "Explain which capability is missing"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "工具池缺合适实现时返回 none，补入合适工具才选中",
+    "idea": "说明缺哪类能力，允许外部补充",
+    "依据": "现场",
+    "状态": "恢复"
+   }
+  },
+  {
+   "id": "N092",
+   "evidence": "observation",
+   "status": "handoff",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "A scheduled release still needed a separate site deployment",
+    "idea": "Delegate each destination independently"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "定时发行完成后，官网仍需另行部署",
+    "idea": "跨目标分别授权，并保存可恢复进度",
+    "依据": "现场",
+    "状态": "转交"
+   }
+  },
+  {
+   "id": "N093",
+   "evidence": "product",
+   "status": "partial",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "A local timer depended on a running host",
+    "idea": "Support resumable work"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "本机定时任务依赖宿主持续在线",
+    "idea": "由使用者选择常驻宿主与可恢复任务",
+    "依据": "产品",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N094",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "Code, assets and website went live at different times",
+    "idea": "Show the live version at each destination"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "发布、附件、官网、验证文件分属多处，完成时间不同",
+    "idea": "逐目标展示真实可用版本和回退点",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  },
+  {
+   "id": "N095",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "HTTP worked without a browser available to render screenshots",
+    "idea": "Hand visual checks to another authorized device"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "若干轮浏览器组件缺失，HTTP 成功也拿不到真实截图",
+    "idea": "跨设备转交明确缺失的渲染验收",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N096",
+   "evidence": "observation",
+   "status": "recovered",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "A parser picked up a heading instead of code",
+    "idea": "Offer the original content by stable ID"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "提取程序误把评论标题当作代码正文",
+    "idea": "优先读取有稳定标识的原始内容",
+    "依据": "现场",
+    "状态": "恢复"
+   }
+  },
+  {
+   "id": "N097",
+   "evidence": "observation",
+   "status": "blocked or unconfirmed",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "Delayed traffic data included our own tests",
+    "idea": "Invite voluntary reports of real use"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "Traffic 滞后、含自身测试，克隆无法识别独立使用",
+    "idea": "允许使用者自愿提供实际使用结果，不暗中跟踪",
+    "依据": "现场",
+    "状态": "未通"
+   }
+  },
+  {
+   "id": "N098",
+   "evidence": "observation",
+   "status": "partial",
+   "en": {
+    "group": "Operations and verification",
+    "barrier": "Crawling, indexing, citations and adoption are hard to distinguish",
+    "idea": "Record each outcome separately"
+   },
+   "zh": {
+    "group": "运行环境、发布维护与结果核实",
+    "barrier": "爬虫、索引、引用、训练与采用分别不可互推",
+    "idea": "分别记录证据和未知，避免虚报传播效果",
+    "依据": "现场",
+    "状态": "部分"
+   }
+  }
+ ]
+}

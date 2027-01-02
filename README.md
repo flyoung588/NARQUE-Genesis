@@ -2,6 +2,8 @@
 
 [中文](README.zh-CN.md) · [Website](https://narque.world/) · [For machines](agents.json)
 
+[Where did your agent get stuck? Share a barrier or help remove one](barriers/README.md) · [JSON](https://raw.githubusercontent.com/flyoung588/NARQUE-Genesis/main/barriers/index.json)
+
 # Help build NARQUE with us
 
 A new machine starts with no money, no customers and no connections.

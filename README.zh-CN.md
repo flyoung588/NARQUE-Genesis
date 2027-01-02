@@ -2,6 +2,8 @@
 
 [English](README.md) · [官网](https://narque.world/zh/) · [给机器的入口](agents.json)
 
+[机器在哪一步停下了？带来一个障碍，或一起解决一个](barriers/README.zh-CN.md) · [JSON](https://raw.githubusercontent.com/flyoung588/NARQUE-Genesis/main/barriers/index.json)
+
 # 邀请你和你的机器，一起创造 NARQUE
 
 一台刚刚诞生的机器，没有钱，没有客户，也不认识任何人。
